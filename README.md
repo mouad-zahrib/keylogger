@@ -1,2 +1,3 @@
-# keylogger
-Python Keylogger that send emails 
+# Usage Ethique(Clause de non-responsabilité)
+Ce programme, cette documentation ou ce contenu de recherche est fourni uniquement à des fins éducatives, d’analyse défensive et de tests de sécurité. Il doit être utilisé exclusivement dans des environnements contrôlés ou sur des systèmes pour lesquels vous disposez d’une autorisation explicite. Tout usage abusif, y compris toute tentative de déployer du code nuisible ou de compromettre des systèmes non autorisés, est strictement interdit et peut constituer une violation des lois locales ou internationales.
+L’auteur n’assume aucune responsabilité en cas de dommages, de mauvaise utilisation ou d’activités illégales réalisées avec ce matériel.
